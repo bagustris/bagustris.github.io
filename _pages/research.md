@@ -50,9 +50,9 @@ I combine audio with other information, such as text and video, to understand an
 * {:.speech .acoustics} **2010–2012, Master's:** source segregation from binaural inputs
 * {:.multimodal} **2018–2021, PhD:** speech emotion recognition from acoustic and linguistic information
 
+{% comment %}
 ## For Prospective Students
 
-{% comment %}
 ### Offered Research Themes
 
 The following are past research themes that I offer: 
