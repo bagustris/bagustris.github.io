@@ -17,7 +17,7 @@ redirect_from:
 
 Higher Education
 ======
-* {:.multimodal} Ph.D. in Information Science, Japan Advanced Institute of Science and Technology, 2018-2021
+* {:.speech :.multimodal} Ph.D. in Information Science, Japan Advanced Institute of Science and Technology, 2018-2021
   * Dissertation: Dimensional Speech Emotion Recognition by Fusing Acoustic and Linguistic Information
   * Advisor(s): Prof. Masato Akagi  
 * {:.speech .acoustics} M.E. in Engineering Physics, Sepuluh Nopember Institute of Technology, 2010-2012

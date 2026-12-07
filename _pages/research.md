@@ -48,7 +48,7 @@ I combine audio with other information, such as text and video, to understand an
 
 * {:.acoustics} **2005–2009, Bachelor's:** machine sound separation for fault detection
 * {:.speech .acoustics} **2010–2012, Master's:** source segregation from binaural inputs
-* {:.multimodal} **2018–2021, PhD:** speech emotion recognition from acoustic and linguistic information
+* {:.speech :.multimodal} **2018–2021, PhD:** speech emotion recognition from acoustic and linguistic information
 
 {% comment %}
 ## For Prospective Students
@@ -75,7 +75,7 @@ The following are past research themes that I offer:
 
 ### Research Topics/Themes
 
-Read my [papers](https://scholar.google.co.jp/citations?user=xuiLAewAAAAJ&hl=en). Usually, I write down the remaining tasks for future work in that topic.
+Read my [papers](https://bagustris.github.io/publications/). Usually, I write down the remaining tasks for future work in that topic.
 
 For master's level, you can also propose your research theme. PhD students are expected to have a clear research direction and be able to work independently. 
 
