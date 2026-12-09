@@ -107,10 +107,12 @@ The timeline is on a yearly basis; it can be adapted for undergraduate students 
 ### Research Grants
 
 1. Simulation and prediction of Soekarno-Hatta Airport train noises (Funded by LPPM ITS 2017)
-2. COVID-19 cross-dataset detection based on cough data with deep learning methods (TM/DRPM-ITS/PN.01.003, Funded by ITS 2022)
-3. 音声の音源-調音分解を用いた自己教師あり表現学習 (Kakenhi B, 2024-2027)  
-4. Leveraging ASR Technology for Japanese Language Learning and Paralinguistic Analysis (NAIST Senju Monju project FY2026/2027: Phase 1 Early-career Researcher Support Program))
-5. Research grant with private company on speaker diarization FY2026/2027.
+2. RANCANG BANGUN SISTEM INFORMASI DAN PERANGKAT INTELLIGENT HEALTH DIAGNOSYS UNTUK PEMETAAN PENYAKIT MENULAR COVID-19 DAN BATUK BERDASARKAN SUARA PARU-PARU (SK PENELITIAN FLAGSHIP ITS tahun 2021)
+3. COVID-19 cross-dataset detection based on cough data with deep learning methods (TM/DRPM-ITS/PN.01.003, Funded by ITS 2022)
+4. 音声の音源-調音分解を用いた自己教師あり表現学習 (Kakenhi B, 2024-2027)  
+5. Leveraging ASR Technology for Japanese Language Learning and Paralinguistic Analysis (NAIST Senju Monju project FY2026/2027: Phase 1 Early-career Researcher Support Program))
+6. Research grant with private company on speaker diarization FY2026/2027.
+7. Research grant with private company on emotional voice conversion FY2026/2027.
 
 ### Travel Grants
 
