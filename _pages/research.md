@@ -13,9 +13,9 @@ author_profile: true
 
 ## Research Focus
 
-My research goals are aimed at extracting knowledge from acoustic information (aka acoustic features). Examples of this theme include: speech emotion recognition, abnormal sound detection, and audio classification. Moreover, the research can be extended to vibration signals.
+My research goals are aimed at extracting knowledge from acoustic information (aka acoustic features). Examples of this theme include: speech emotion recognition, abnormal sound detection, and audio classification. Moreover, the research can be extended to other multimodal data such as text, image/video, and vibration signals.
 
-My approaches to achieve these goals are defined by: (1) data-driven approach (instead of physical modeling), (2) focus on practical implementation (instead of theoretical solutions), and (3) solving real problems/data (not just simulation). Another consideration is robustness (how stable/consistent the model is given any perturbation instead of correctness) and generalization (how well the model performs on unseen data).
+My approaches to achieve these goals are defined by: (1) data-driven approach (instead of physical modeling), (2) focus on practical impact (instead of theoretical solutions only), and (3) solving real problems/data (not just simulation). Another consideration is robustness (how stable/consistent the model is given any perturbation instead of correctness) and generalization (how well the model performs on unseen data).
 
 For me, science should be evidence-based, implementable, and consistent. My research is result-oriented instead of process-oriented. This doesn't mean that the process (physical phenomena, modeling, math, and algorithms) is not important. If we understand the process very well, the solution may appear by itself. Still, there must be a reason (rationale) for doing such research. Then, I judge my research mainly based on the results.
 
@@ -43,6 +43,12 @@ I study sound and vibration beyond speech, such as cough sounds, machine noise, 
 I combine audio with other information, such as text and video, to understand and generate human communication.
 
 [See multimodal publications](/publications/?theme=multimodal)
+
+### Research Applications
+
+- Well-being analysis
+- Language learning
+- Privacy, safety, and security
 
 ### Research Journey
 
@@ -85,13 +91,13 @@ An example repository for ~~undergraduate~~ final projects can be seen [in this 
 
 {% endcomment %}
 
-### Teaching Policy
+## Teaching Policy
 
 There are no specific requirements for master's students; however, doctoral students require **a publication** before enrollment, at minimum hosted in IEEE Xplore or equivalent. A strong background in signal processing and machine learning is a plus for student candidates. I prefer to supervise students who are highly motivated and passionate about research and previously have used either Nkululeko, Speechain, or [other my toolkits](https://github.com/bagustris). My research interests are speech, acoustics, and multimodal. PhD students should propose their themes independently. I choose practicability for choosing research topics (but still, there should be contribution/novelty in research). Regular meetings (lab study, seminar, meeting) are keys to discuss progress, challenges, and next steps. Students are encouraged to actively **read** relevant literature, **do** experiments, and critically **analyze** the results. While research is important, health is also a priority, both physically and mentally. Ultimately, I aim to help students develop their research skills and contribute meaningfully to their field of study.
 
 For undergraduate level, I will try to provide the baseline method, and you will improve the results using your proposed method.
 
-### Typical Timeline
+## Typical Timeline
 
 ![Timeline for undergraduate](/images/timeline.drawio.png)
 <!-- (/images/pengerjaan-ta.png) -->  
@@ -107,10 +113,10 @@ The timeline is on a yearly basis; it can be adapted for undergraduate students 
 ### Research Grants
 
 1. Simulation and prediction of Soekarno-Hatta Airport train noises (Funded by LPPM ITS 2017)
-2. RANCANG BANGUN SISTEM INFORMASI DAN PERANGKAT INTELLIGENT HEALTH DIAGNOSYS UNTUK PEMETAAN PENYAKIT MENULAR COVID-19 DAN BATUK BERDASARKAN SUARA PARU-PARU (SK PENELITIAN FLAGSHIP ITS tahun 2021)
+2. Design of an information system and intelligent health diagnosis device for mapping COVID-19 and cough, based on lung sounds (ITS Flagship Research, 2021)
 3. COVID-19 cross-dataset detection based on cough data with deep learning methods (TM/DRPM-ITS/PN.01.003, Funded by ITS 2022)
 4. 音声の音源-調音分解を用いた自己教師あり表現学習 (Kakenhi B, 2024-2027)  
-5. Leveraging ASR Technology for Japanese Language Learning and Paralinguistic Analysis (NAIST Senju Monju project FY2026/2027: Phase 1 Early-career Researcher Support Program))
+5. Leveraging ASR Technology for Japanese Language Learning and Paralinguistic Analysis (NAIST Senju Monju project FY2026/2027: Phase 1 Early-career Researcher Support Program)
 6. Research grant with private company on speaker diarization FY2026/2027.
 7. Research grant with private company on emotional voice conversion FY2026/2027.
 

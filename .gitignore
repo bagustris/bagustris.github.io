@@ -19,3 +19,6 @@ Thumbs.db
 
 # Python caches from tests
 __pycache__/
+
+# AI chat transcripts
+.specstory/
