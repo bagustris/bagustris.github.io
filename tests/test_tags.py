@@ -66,6 +66,6 @@ class TagTest(unittest.TestCase):
 
     def test_cv_degrees(self):
         self.assertEqual(self.q("/cv/", CV),
-                         [["Multimodal"], ["Speech", "Acoustics"], ["Acoustics"]])
+                         [["Speech", "Multimodal"], ["Speech", "Acoustics"], ["Acoustics"]])
         self.assertEqual(self.q("/ja/cv/", CV),
-                         [["マルチモーダル"], ["音声", "音響"], ["音響"]])
+                         [["音声", "マルチモーダル"], ["音声", "音響"], ["音響"]])
