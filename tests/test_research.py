@@ -15,13 +15,12 @@ class ResearchTest(unittest.TestCase):
     def test_structure(self):
         self.assertEqual(self.headings("/research/"), [
             "Research Focus", "Research Areas", "Speech", "Acoustics", "Multimodal",
-            "Research Journey", "For Prospective Students", "Other Topics/Themes",
-            "Typical Timeline", "Style Guide", "Teaching Policy", "Funding and Awards",
+            "Research Applications", "Research Journey",
+            "Teaching Policy", "Typical Timeline", "Funding and Awards",
             "Research Grants", "Travel Grants", "Scholarships"])
         self.assertEqual(self.headings("/ja/research/"), [
-            "研究の焦点", "研究分野", "音声", "音響", "マルチモーダル", "これまでの歩み",
-            "学生の方へ", "その他のトピック・テーマ", "標準的なタイムライン", "スタイルガイド",
-            "指導方針", "助成と奨学金", "助成研究プロジェクト", "渡航助成", "奨学金"])
+            "研究の焦点", "研究分野", "音声", "音響", "マルチモーダル", "研究の応用",
+            "これまでの歩み", "指導方針", "標準的なタイムライン", "助成と奨学金", "助成研究プロジェクト", "渡航助成", "奨学金"])
 
     def test_area_anchors_and_links(self):
         for url in ("/research/", "/ja/research/"):
@@ -52,4 +51,4 @@ class ResearchTest(unittest.TestCase):
         self.assertEqual(query(self.site, "/research/", """
           return [...document.querySelector('#research-journey + ul').children].map(li =>
             [...li.querySelectorAll('.area-tag')].map(t => t.textContent.trim()));"""),
-          [["Acoustics"], ["Speech", "Acoustics"], ["Multimodal"]])
+          [["Acoustics"], ["Speech", "Acoustics"], ["Speech", "Multimodal"]])
