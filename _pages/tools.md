@@ -1,5 +1,7 @@
 ---
 permalink: /tools/
+lang: en
+lang_ref: tools
 title: "Tools and Projects"
 description: "Open-source toolkits maintained by Bagus Tris Atmaja: Nkululeko, Speechain, and PaperRAG — for speech AI, speaker characteristics prediction, and research-paper RAG."
 author_profile: true
@@ -43,12 +45,12 @@ A benchmarking framework for evaluating and comparing multimodal models across v
 - 🌐 Site: [human-ai-lab.github.io/multibench](https://human-ai-lab.github.io/multibench)
 - Source: [github.com/human-ai-lab/multibench](https://github.com/human-ai-lab/multibench)
 
-### [PaperRAG](https://bagustris.github.io/paperrag)
+### [PaperRAG](https://paperrag.readthedocs.io)
 
 Local-first, CPU-friendly retrieval-augmented generation (RAG) over research
 papers — chat with your literature without sending it to a remote API.
 
-- 🌐 Site: [bagustris.github.io/paperrag](https://bagustris.github.io/paperrag)
+- 🌐 Site: [paperrag.readthedocs.io](https://paperrag.readthedocs.io)
 - 💻 Source: [github.com/bagustris/paperrag](https://github.com/bagustris/paperrag)
 
 ### Yomitan-PDF-Viewer 
@@ -65,7 +67,7 @@ Jekyll theme with two columns, a static site generator for academic and research
 
 ### Kanji Drills
 A Progressive Web App (PWA) for learning Japanese kanji, with spaced repetition and quizzes by mimicking how Japanese elementary school learn kanji (no on/kunyomi, simple words and sentences).  
-- 🌐 Site: [bagustris.github.io/kanji-drills](bagustris.github.io/kanji-drills)  
+- 🌐 Site: [bagustris.github.io/kanji-drill](https://bagustris.github.io/kanji-drill)  
 
 ### Kotoba
 A Progressive Web App (PWA) for learning Japanese vocabulary with philosophy that *language is a collection of words*. Contains more than 5,000 words with spaced repetition and sentence example. 
@@ -81,7 +83,7 @@ A Progressive Web App (PWA) for Japanese-English dictionary with more than 100,0
 
 ### Wani Kanji
 A Progressive Web App (PWA) for learning Japanese kanji with spaced repetition using **lesson** and **review** *by typing*.  
-- 🌐 Site: [bagustris.github.io/wani-kanji](https://bagustris.github.io/wanikanji)  
+- 🌐 Site: [bagustris.github.io/wanikanji](https://bagustris.github.io/wanikanji)  
 
 ### Onchou  
 A Progressive Web App (PWA) for learning Japanese pitch accent based on learner voice recording (no data sent to server).  

@@ -1,7 +1,9 @@
 ---
 permalink: /tutorials/
+lang: en
+lang_ref: tutorials
 title: "Tutorials"
-description: "Hands-on tutorials by Bagus Tris Atmaja: shell, Linux, Python, signal processing, NLP, speech recognition, LaTeX, Git, and more."
+description: "Hands-on tutorials by Bagus Tris Atmaja: shell, Linux, Python, signal processing, NLP, speech recognition, LaTeX, and more."
 author_profile: true
 ---
 
@@ -35,8 +37,6 @@ source — pull requests and issues welcome on the linked repos.
 
 ## Productivity Tools
 
-- [**Tutorial Git**](https://bagustris.github.io/tutorial-git) — Beginner · English
-  &nbsp;<br>Version control with Git: clone, commit, branch, merge, and remote workflows.
 - [**Tutorial LaTeX**](https://github.com/bagustris/tutorial-latex) — Beginner · English
   &nbsp;<br>Writing technical documents and papers in LaTeX.
 - [**Spreadsheet Tutorial**](https://bagustris.github.io/spreadsheet-tutorial) — Beginner · English

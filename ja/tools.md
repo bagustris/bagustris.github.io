@@ -41,11 +41,11 @@ author_profile: true
 - 🌐 サイト: [human-ai-lab.github.io/multibench](https://human-ai-lab.github.io/multibench)
 - ソースコード: [github.com/human-ai-lab/multibench](https://github.com/human-ai-lab/multibench)
 
-### [PaperRAG](https://bagustris.github.io/paperrag)
+### [PaperRAG](https://paperrag.readthedocs.io)
 
 研究論文に対する、ローカル実行・CPU対応の検索拡張生成（RAG）ツールです。文献を外部APIに送らずに対話できます。
 
-- 🌐 サイト: [bagustris.github.io/paperrag](https://bagustris.github.io/paperrag)
+- 🌐 サイト: [paperrag.readthedocs.io](https://paperrag.readthedocs.io)
 - 💻 ソースコード: [github.com/bagustris/paperrag](https://github.com/bagustris/paperrag)
 
 ### Yomitan-PDF-Viewer 
@@ -62,7 +62,7 @@ author_profile: true
 
 ### Kanji Drills
 日本語の漢字を学ぶための Progressive Web App（PWA）です。日本の小学生が漢字を学ぶ方法をまねて、間隔反復とクイズで学習します（音読み・訓読みは扱わず、簡単な単語と文を使います）。  
-- 🌐 サイト: [bagustris.github.io/kanji-drills](https://bagustris.github.io/kanji-drills)  
+- 🌐 サイト: [bagustris.github.io/kanji-drill](https://bagustris.github.io/kanji-drill)  
 
 ### Kotoba
 「言語は単語の集まりである」という考え方に基づく、日本語の語彙学習用 PWA です。5,000 語以上を収録し、間隔反復と例文に対応しています。 
@@ -79,7 +79,7 @@ author_profile: true
 
 ### Wani Kanji
 **レッスン**と**復習**を**タイピング**で行い、間隔反復で漢字を学ぶ PWA です。  
-- 🌐 サイト: [bagustris.github.io/wani-kanji](https://bagustris.github.io/wanikanji)  
+- 🌐 サイト: [bagustris.github.io/wanikanji](https://bagustris.github.io/wanikanji)  
 
 ### Onchou  
 学習者自身の録音をもとに日本語のピッチアクセントを学ぶ PWA です（データはサーバーに送信されません）。  

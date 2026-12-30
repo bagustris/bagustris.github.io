@@ -17,7 +17,7 @@ author_profile: true
 
 # ITS（スラバヤ工科大学）
 ## 2022/2023 年度 奇数学期（Ganjil）
-- [Getaran](https://github.com/bagustris/getaran)（振動）
+- Getaran（振動）
 - Fisika Bangunan（建築物理）
 - [Pemrosesan Sinyal S1](https://github.com/bagustris/python-for-signal-processing)（信号処理・学部）
 - [Pemrosesan Sinyal S2](https://github.com/bagustris/sigpro-s2)（信号処理・大学院）

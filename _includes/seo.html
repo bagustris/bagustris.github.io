@@ -59,7 +59,7 @@
   {% endif %}
 {% elsif page.lang_ref %}
   <link rel="alternate" hreflang="en" href="{{ page.url | prepend: seo_url | replace: '/index.html', '/' }}">
-  <link rel="alternate" hreflang="ja" href="{{ seo_url }}/ja/{{ page.lang_ref }}/">
+  <link rel="alternate" hreflang="ja" href="{{ seo_url }}/ja/{% unless page.lang_ref == 'about' %}{{ page.lang_ref }}/{% endunless %}">
   <link rel="alternate" hreflang="x-default" href="{{ page.url | prepend: seo_url | replace: '/index.html', '/' }}">
 {% endif %}
 

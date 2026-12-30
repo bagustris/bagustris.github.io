@@ -2,7 +2,7 @@
 layout: single
 permalink: /ja/tutorials/
 title: "チュートリアル"
-description: "Bagus Tris Atmaja によるハンズオン形式のチュートリアル：シェル、Linux、Python、信号処理、自然言語処理、音声認識、LaTeX、Git など。"
+description: "Bagus Tris Atmaja によるハンズオン形式のチュートリアル：シェル、Linux、Python、信号処理、自然言語処理、音声認識、LaTeX など。"
 lang: ja
 lang_ref: tutorials
 author_profile: true
@@ -37,8 +37,6 @@ author_profile: true
 
 ## 生産性ツール
 
-- [**Tutorial Git**](https://bagustris.github.io/tutorial-git) — 初級 · 英語
-  &nbsp;<br>Git によるバージョン管理：クローン、コミット、ブランチ、マージ、リモートでの作業。
 - [**Tutorial LaTeX**](https://github.com/bagustris/tutorial-latex) — 初級 · 英語
   &nbsp;<br>LaTeX で技術文書や論文を書く方法。
 - [**Spreadsheet Tutorial**](https://bagustris.github.io/spreadsheet-tutorial) — 初級 · 英語
