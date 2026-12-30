@@ -3,16 +3,18 @@ layout: archive
 title: "Talks"
 description: "Talks, presentations, conference appearances, and recent updates from Bagus Tris Atmaja's speech processing research."
 permalink: /talks/
+lang: en
+lang_ref: talks
 author_profile: true
 ---
 > Convey from me, even if it is one verse.  
 > Say the truth even though it is bitter (i.e. difficult to admit)  
 
 ## Talks, Presentations, News, Updates  
-* **11/25/2026**: Attending O-COCOSODA 2026 in Cebu, Philippines. Authoring total of 5 papers.  
+* **25/11/2026**: Attending O-COCOSDA 2026 in Cebu, Philippines. Authoring total of 5 papers.  
 * **11/11/2026**: Attending APSIPA 2026 in Bangkok, Thailand (authoring 5 papers in total).  
 * **26/10/2026**: Participating in "Diaspora Berdampak" in Brawijaya University, Malang, Indonesia.  
-* **15/09/2026**: Four papers were accepted at [O-COCOSDA 2026](https://www.ococosda2026.com.ph/)! See you in Manila, Philippines. 
+* **15/09/2026**: Four papers were accepted at [O-COCOSDA 2026](https://www.ococosda2026.com.ph/)! See you in Cebu, Philippines. 
 * **09/09/2026**: One paper accepted at [SLT 2026](https://attend.ieee.org/slt-2026/)!
 * **31/07/2026**: FOUR papers were accepted at APSIPA-ASC 2026. See you in Bangkok, Thailand!
 * **11/07/2026**: Attending [Kansai Joint Speech Seminar at Osaka Institute of Technology](https://www.oit.ac.jp/personal/splab/kansai-sp/63.html), Osaka, Japan 

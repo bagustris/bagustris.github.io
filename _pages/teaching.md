@@ -3,6 +3,8 @@ layout: archive
 title: "Teaching"
 description: "Courses, lectures, and supervised projects taught by Bagus Tris Atmaja at NAIST and ITS, covering speech AI, multisensory AI, and machine learning."
 permalink: /teaching/
+lang: en
+lang_ref: teaching
 author_profile: true
 ---
 > When one teaches, two learn (Robert Heinlein). 
@@ -13,7 +15,7 @@ author_profile: true
 
 # At  ITS (Sepuluh Nopember Institute of Technology)
 ## Semester Ganjil 2022/2023:
-- [Getaran](https://github.com/bagustris/getaran)
+- Getaran
 - Fisika Bangunan
 - [Pemrosesan Sinyal S1](https://github.com/bagustris/python-for-signal-processing)
 - [Pemrosesan Sinyal S2](https://github.com/bagustris/sigpro-s2)

@@ -62,12 +62,12 @@ import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.mi
 
 const LINKS = {
   '研究':                    '/ja/research/',
-  'ツール':                  '/tools/',
-  'チュートリアル':          '/tutorials/',
-  '論文':                    '/publications/',
+  'ツール':                  '/ja/tools/',
+  'チュートリアル':          '/ja/tutorials/',
+  '論文':                    '/ja/publications/',
   'Nkululeko':               'https://nkululeko.readthedocs.io/en/latest/',
   'Speechain':               'https://bagustris.github.io/speechain',
-  'PaperRAG':                'https://bagustris.github.io/paperrag',
+  'PaperRAG':                'https://paperrag.readthedocs.io',
   'Audiokit':                'https://github.com/bagustris/audiokit',
   'Sherox':                  'https://github.com/bagustris/sherox',
   'ShellとLinux':            'https://bagustris.github.io/tutorial-shell',

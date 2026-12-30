@@ -3,6 +3,8 @@ layout: archive
 title: "Publications"
 description: "Peer-reviewed publications by Bagus Tris Atmaja in speech emotion recognition, pathological voice detection, multimodal fusion, and speech processing."
 permalink: /publications/
+lang: en
+lang_ref: publications
 author_profile: true
 ---
 {% include area-tags.html publications=true %}
@@ -33,7 +35,7 @@ If you don't have access to some of the papers below, please feel free to contac
 
 2. {:.speech} F. Burkhardt, **B. T. Atmaja**, and B. Schuller, "Nkululeko: fully automated processing of speech databases", *3rd Interdisciplinary Conference on Voice Communication (VoiceID) 2026*, September 2-4, 2026, Jena, Germany.
 
-3. {:.speech} W. Zhou, **B. T. Atmaja**, and S. Sakti, "Beyond One-Size-Fits-All: Personalized and Culturally Adaptive Emotional TTS via Interactive Optimization of Individual Emotion Perception Spaces", *INTERSPEECH 2026*, Sidney, Australia.
+3. {:.speech} W. Zhou, **B. T. Atmaja**, and S. Sakti, "Beyond One-Size-Fits-All: Personalized and Culturally Adaptive Emotional TTS via Interactive Optimization of Individual Emotion Perception Spaces", *INTERSPEECH 2026*, Sydney, Australia.
 
 4. {:.speech} **B. T. Atmaja** and A. Sasou, “Evaluating multilingual self-supervised learning models for multilingual speech emotion recognition,” Journal of Signal Processing, vol. 30, no. 5, 2026. [PDF](../files/30_161.pdf)  
 

@@ -57,6 +57,15 @@
   }
 }
 
+/* absolutely positioned: keep the footer beside the fixed 260px sidebar */
+@media (min-width: 769px) {
+  .page__footer {
+    left: 260px;
+    right: 0;
+    width: auto;
+  }
+}
+
 .page__footer-copyright {
   font-family: $global-font-family;
   font-size: $type-size-7;

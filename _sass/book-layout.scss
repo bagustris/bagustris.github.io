@@ -205,6 +205,13 @@ body { margin: 0; }
   padding: 0;
 }
 
+// Long display equations scroll on their own instead of widening the page
+mjx-container[display="true"] {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
 @media (max-width: 768px) {
   .mobile-header { display: flex; }
 

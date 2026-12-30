@@ -17,8 +17,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-# Analytics never runs in tests. Its inline script also has a known, older syntax
-# error under `layout: compress` that would hide errors in the code under test.
+# Analytics never runs in tests.
 ANALYTICS = re.compile(r"<script>(?:(?!</script>).)*?googletagmanager(?:(?!</script>).)*</script>", re.S)
 SKIP_TOP_LEVEL = {".git", "_site", "vendor", "bak", ".specstory", ".vscode", ".superpowers"}
 
